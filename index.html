@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Anatomy Flashcards</title>
-<meta name="claude:search" content="Anatomy and physiology flashcard app for a 600x600 smart glasses display. Covers all major body systems plus basic terminology, with locations and functions. Flip cards and mark Got it or Again so missed cards return. Also has labeled schematic diagrams of each body system in a separate section. Dark high-contrast layout like Anki.">
+<meta name="claude:search" content="Anatomy and physiology flashcard app for a 600x600 smart glasses display. Covers all major body systems plus basic terminology and lecture chapters on nervous tissue and the brain, with locations and functions. Flip cards and mark Got it or Again so missed cards return. Also has labeled schematic diagrams of each body system in a separate section. Dark high-contrast layout like Anki.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--bg:#000;--fg:#f2f2f2;--dim:#9a9a9a;--card:#16202e;--accent:#6ee7b7;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -36,6 +36,184 @@ button:focus,button:hover{border-color:var(--accent);outline:none}
 <div id="app"></div>
 <script>
 const RAW={
+"Ch 12 Nervous Tissue":`T|CNS vs PNS?|CNS = brain and spinal cord. PNS = nerves and ganglia
+F|Three general functions of the nervous system?|Collect information, process and evaluate it, initiate a response
+T|Sensory (afferent) vs motor (efferent) division?|Sensory carries input from receptors to the CNS; motor carries output from the CNS to effectors
+T|Somatic vs visceral sensory?|Somatic: stimuli we consciously perceive. Visceral: stimuli we usually don’t perceive (heart, kidneys)
+T|Somatic vs autonomic motor?|Somatic: voluntary, to skeletal muscle. Autonomic: involuntary, to heart, smooth muscle, glands (sympathetic and parasympathetic)
+T|What is a nerve? A ganglion?|Nerve: bundle of parallel axons in the PNS. Ganglion: cluster of neuron cell bodies in the PNS
+T|Three connective tissue wrappings of a nerve?|Epineurium (whole nerve), perineurium (fascicle), endoneurium (single axon)
+F|Endoneurium function?|Delicate areolar tissue that separates and electrically insulates each axon
+T|Sensory, motor, and mixed nerves?|Sensory: sensory neurons only. Motor: motor only. Mixed: both (most named nerves)
+T|Three parts of a neuron?|Cell body (soma), dendrites, axon
+F|Cell body function?|Holds the nucleus; integrates graded potentials and conducts them to the axon
+F|Dendrite function?|Short, unmyelinated processes that receive input and pass it to the cell body
+T|Nissl bodies?|Chromatophilic substance: free and bound ribosomes in the cell body
+L|Where is the axon hillock?|Where the axon attaches to the cell body (triangular region of the soma)
+T|Axoplasm vs axolemma?|Axoplasm: axon cytoplasm. Axolemma: axon membrane
+T|Axon collaterals, telodendria, synaptic knobs?|Branches of the axon; axon terminals; tips that hold synaptic vesicles of neurotransmitter
+F|Neurofibril function?|Bundled neurofilaments that give tensile strength
+T|Multipolar neuron?|Many dendrites, one axon; most common type
+T|Bipolar neuron?|One dendrite, one axon; rare (e.g., retina)
+T|Unipolar neuron?|One process that splits into peripheral and central processes; most sensory neurons
+T|Anaxonic neuron?|Has dendrites but no axon
+F|Sensory neurons?|Carry input from receptors to the CNS; most are unipolar
+F|Motor neurons?|Carry output from the CNS to effectors; all multipolar
+L|Where are interneurons?|Within the CNS (about 99% of neurons); integrate and link sensory and motor neurons
+T|Electrical vs chemical synapse?|Electrical: gap junctions, fast, rare. Chemical: neurotransmitter crosses the synaptic cleft, common
+T|Steps at a chemical synapse?|Neurotransmitter released into cleft, binds postsynaptic receptors, starts a graded postsynaptic potential
+F|What are glial cells?|Nonexcitable support cells that protect, nourish, and scaffold neurons; can undergo mitosis
+F|Astrocytes?|Most abundant CNS glia; form the blood-brain barrier, regulate extracellular fluid (e.g., K+), support neurons
+F|Ependymal cells?|Line brain and spinal cord cavities; part of choroid plexus, which makes CSF
+F|Microglia?|CNS phagocytes that engulf pathogens and debris
+F|Oligodendrocytes?|Myelinate CNS axons; one cell can myelinate several axons
+F|Satellite cells?|PNS glia around cell bodies in ganglia; insulate and regulate nutrient/waste exchange
+F|Neurolemmocytes (Schwann cells)?|Myelinate PNS axons, about 1 mm each; form the neurilemma
+T|Myelin?|Layers of glial membrane, high in lipid; insulates the axon and speeds conduction
+T|Nodes of Ranvier?|Gaps between myelinating cells (neurofibril nodes)
+T|Neurilemma?|Neurolemmocyte cytoplasm and nucleus pushed to the edge; in PNS, not CNS
+T|Pumps vs channels?|Pumps use energy to move ions against gradients; channels let ions diffuse down gradients
+T|Types of channels?|Leak (always open), chemically gated, voltage-gated, modality gated
+T|Three states of voltage-gated Na+ channels?|Resting (activation gate closed, inactivation open); activated (both open); inactivated (activation open, inactivation closed)
+L|Where is each channel type?|Receptive segment: chemically gated. Axon hillock and axon: voltage-gated Na+ and K+. Synaptic knob: voltage-gated Ca2+
+T|Four functional segments of a neuron?|Receptive, initial, conductive, transmissive
+T|Resting membrane potential?|About –70 mV; cytosol is negative relative to interstitial fluid
+T|Resting ion distribution?|K+ higher inside; Na+, Cl–, Ca2+ higher outside
+F|What mainly sets the RMP?|K+ diffusing out (alone it would give –90 mV); a small Na+ leak makes it –70 mV
+F|Na+/K+ pump?|Moves 3 Na+ out and 2 K+ in; adds about –3 mV and maintains the gradients
+F|Graded potentials?|Small, short, local RMP changes from chemically gated channels in the receptive segment; depolarize or hyperpolarize
+T|EPSP vs IPSP?|EPSP: depolarization (Na+ in). IPSP: hyperpolarization (K+ out or Cl– in)
+T|Threshold?|About –55 mV; the minimum depolarization at the axon hillock to fire an action potential
+T|Spatial vs temporal summation?|Spatial: inputs from many places at once. Temporal: repeated inputs from one neuron in quick succession
+T|All-or-none law?|At threshold the action potential is full strength; below threshold none occurs
+F|Depolarization?|Na+ enters through voltage-gated Na+ channels, making the inside positive (to about +30 mV)
+F|Repolarization?|Voltage-gated K+ channels open and K+ exits, returning toward negative
+T|Hyperpolarization after an AP?|K+ channels stay open too long, so the potential dips below RMP before recovering
+T|Absolute vs relative refractory period?|Absolute (~1 ms): no AP possible. Relative: a stronger-than-normal stimulus can fire one
+F|Why is there a refractory period?|Keeps the impulse moving toward the synaptic knob instead of backward
+T|Continuous vs saltatory conduction?|Continuous: unmyelinated, along the whole axon. Saltatory: myelinated, jumps node to node, faster and uses less ATP
+F|What sets conduction speed?|Axon diameter (thicker is faster) and myelination (myelinated is faster)
+F|Events at the synaptic knob?|AP opens voltage-gated Ca2+ channels, Ca2+ enters, vesicles undergo exocytosis, neurotransmitter is released
+T|Graded potential vs action potential?|Graded: receptive region, chemically gated, local, variable size. AP: axon, voltage-gated, all-or-none, propagated
+T|Ways neurotransmitter is removed?|Enzyme breakdown, reuptake by presynaptic transporters, diffusion and glial uptake
+F|Acetylcholinesterase?|Breaks acetylcholine into choline and acetate in the synaptic cleft
+T|Nicotinic vs muscarinic receptors?|Nicotinic: direct, Na+ in, EPSP. Muscarinic: indirect via G proteins, EPSP or IPSP
+T|Drugs that affect neurotransmission?|SSRIs block serotonin reuptake; galantamine inhibits AChE (Alzheimer); botulinum toxin blocks ACh release; atropine blocks muscarinic receptors
+T|Converging circuit?|Many inputs onto one postsynaptic neuron (cooking smells lead to salivation)
+T|Diverging circuit?|One neuron spreads to many (walking commands to several muscles)
+T|Reverberating circuit?|Feedback gives repeated, cyclical activity (breathing during sleep)
+T|Parallel-after-discharge circuit?|Signal takes several paths of different lengths, arriving at different times; higher-order thinking`,
+"Ch 13 Brain":`T|Four major brain regions?|Cerebrum, diencephalon, brainstem, cerebellum
+T|Gyri, sulci, fissures?|Gyri: ridges. Sulci: grooves. Fissures: deep sulci
+T|Gray vs white matter?|Gray: cell bodies, dendrites, unmyelinated axons. White: myelinated axons in tracts
+T|Cortex vs nucleus?|Cortex: superficial gray matter. Nucleus: cluster of cell bodies inside the CNS
+F|What protects the brain?|Skull, meninges, cerebrospinal fluid, blood-brain barrier
+T|Meninges, deep to superficial?|Pia mater, arachnoid mater, dura mater
+L|Pia mater?|Innermost meninx; adheres to the brain surface
+L|Subarachnoid space?|Between arachnoid and pia mater; contains CSF
+T|Dura mater layers?|Periosteal (outer, lines skull) and meningeal (inner)
+T|Dural venous sinuses?|Where dural layers separate to drain blood from the brain
+T|Subdural vs epidural space?|Subdural: potential space that fills with blood if a vein ruptures. Epidural: potential space between dura and skull
+L|Falx cerebri?|Midline in the longitudinal fissure between hemispheres; holds sagittal sinuses
+L|Tentorium cerebelli?|Separates occipital and temporal lobes from cerebellum; notch lets the brainstem through
+L|Falx cerebelli?|Vertical, between the cerebellar hemispheres; holds occipital sinus
+L|Diaphragma sellae?|Smallest dural septum; roof over the sella turcica with an opening for the pituitary stalk
+T|Four ventricles?|Two lateral, a third, and a fourth
+L|Lateral ventricles?|Large cavities in the cerebrum, separated by the septum pellucidum
+L|Third ventricle?|Narrow space in the diencephalon; joins lateral ventricles via interventricular foramina
+L|Fourth ventricle?|Between pons and cerebellum; joined to the third by the cerebral aqueduct; opens to the subarachnoid space
+F|Functions of CSF?|Buoyancy (cuts apparent brain weight ~95%), cushioning, stable chemical environment
+L|Where is CSF made?|Choroid plexus in each ventricle (ependymal cells plus capillaries)
+T|CSF vs plasma?|CSF has more Na+ and Cl–, less K+, Ca2+, and glucose
+T|CSF drainage?|Excess flows into arachnoid villi (granulations) and drains into dural venous sinuses
+F|Blood-brain barrier?|Controls what enters brain interstitial fluid: tight junctions, thick basement membrane, astrocyte feet
+T|Where is the BBB reduced?|Choroid plexus (makes CSF); hypothalamus and pineal gland (hormone secretion)
+F|Cerebrum?|Intelligence, reasoning, memory, judgment, voluntary muscle control, conscious senses
+F|Corpus callosum?|Largest tract; connects the two hemispheres
+T|Cerebral lateralization?|Some functions are mainly one-sided; speech is usually left hemisphere
+T|Contralateral control?|Each hemisphere senses and controls the opposite side of the body
+T|Five lobes?|Frontal, parietal, temporal, occipital, insula
+L|Frontal lobe boundaries?|Anterior cerebrum; central sulcus is its posterior border; lateral sulcus separates it from the temporal lobe
+F|Frontal lobe functions?|Motor control, concentration, speech, decision making, planning, personality
+L|Parietal lobe?|Superoposterior; between central and parieto-occipital sulci; general sensation (shape, texture)
+L|Temporal lobe?|Inferior to lateral sulcus; hearing and smell
+L|Occipital lobe?|Posterior; vision and visual memories
+L|Insula?|Deep to lateral sulcus; seen by pulling the temporal lobe away; memory and taste
+L|Precentral gyrus?|Frontal lobe, just anterior to central sulcus; primary motor cortex
+L|Postcentral gyrus?|Parietal lobe, just posterior to central sulcus; primary somatosensory cortex
+F|Primary motor cortex?|Controls skeletal muscle on the opposite side; motor homunculus (large hands = fine control)
+L|Broca area?|Inferolateral left frontal lobe in most people; motor speech
+L|Frontal eye field?|Middle frontal gyrus; eye movements for reading
+F|Premotor cortex?|Frontal lobe, in front of primary motor cortex; coordinates learned, skilled movements
+F|Primary somatosensory cortex?|Receives touch, pressure, pain, temperature, proprioception; sensory homunculus (large lips, fingers)
+F|Somatosensory association area?|Just behind the postcentral gyrus; integrates touch so you can identify objects by feel
+L|Primary visual cortex?|Occipital lobe; the visual association area around it recognizes things like faces
+L|Primary auditory cortex?|Temporal lobe; the association area interprets sounds
+L|Primary olfactory cortex?|Temporal lobe; processes odors
+L|Primary gustatory cortex?|Insula; processes taste
+F|Prefrontal cortex?|Front of frontal lobe; complex thought, judgment, personality, planning; still developing in adolescence
+F|Wernicke area?|Typically left hemisphere; language comprehension
+T|Three types of white matter tracts?|Association (same hemisphere), commissural (between hemispheres), projection (cortex to lower brain and spinal cord)
+T|Association tract examples?|Arcuate fibers (neighboring gyri), longitudinal fasciculi (different lobes)
+T|Commissural tract examples?|Corpus callosum, anterior and posterior commissures
+T|Projection tract example?|Corticospinal tract; passes through the internal capsule between thalamus and cerebral nuclei
+F|Cerebral nuclei?|Deep gray matter that helps regulate motor output; disease causes involuntary movements
+T|Parts of the cerebral nuclei?|Caudate, lentiform (putamen + globus pallidus), claustrum, amygdala
+F|Caudate nucleus?|Pattern and rhythm of walking
+F|Putamen vs globus pallidus?|Putamen: subconscious movement. Globus pallidus: adjusts muscle tone via thalamus
+F|Amygdala?|Mood and emotions
+T|Diencephalon parts?|Epithalamus, thalamus, hypothalamus
+L|Thalamus?|Oval gray masses either side of the third ventricle, joined by the interthalamic adhesion
+F|Thalamus function?|Relays and filters sensory signals to the cortex (all conscious senses except smell)
+L|Hypothalamus?|Anteroinferior diencephalon; the infundibulum is the pituitary stalk
+F|Hypothalamus roles?|Autonomic control, endocrine control (ADH, oxytocin), temperature, hunger, thirst, sleep-wake cycle, emotion
+F|Hypothalamic nuclei?|Ventromedial: hunger. Anterior: thirst. Suprachiasmatic: circadian rhythm. Preoptic: temperature
+F|Pineal gland?|Part of the epithalamus; secretes melatonin under suprachiasmatic nucleus control
+T|Brainstem parts?|Midbrain, pons, medulla oblongata
+F|Brainstem?|Connects the rest of the brain to the spinal cord; has ascending/descending tracts, cranial nerve nuclei, reflex centers
+F|Cerebral peduncles?|Midbrain motor tracts carrying voluntary commands from the primary motor cortex
+F|Substantia nigra?|Midbrain; makes dopamine; degeneration causes Parkinson disease
+F|Midbrain tegmentum?|Postural control; contains red nuclei and the reticular formation
+L|Cerebral aqueduct?|In the midbrain; connects third and fourth ventricles
+F|Superior vs inferior colliculi?|Tectum of the midbrain. Superior: visual reflexes. Inferior: auditory reflexes
+F|Pons?|Bulge on anterior brainstem; connects brain, cerebellum, and spinal cord; pontine respiratory center; nuclei of CN V–VIII
+F|Medullary pyramids?|Anterior ridges with corticospinal tracts; they cross so each cortex controls the opposite body side
+F|Olives of the medulla?|Bulges lateral to the pyramids; relay proprioception to the cerebellum
+F|Medulla autonomic centers?|Cardiac, vasomotor, and respiratory centers; coughing, sneezing, vomiting, swallowing
+F|Nucleus cuneatus and gracilis?|In the medulla; receive somatic sensory input and send it to the thalamus via the medial lemniscus
+T|Cerebellum structure?|Second largest brain area; folia, two hemispheres with a central vermis; cortex, arbor vitae (white matter), deep nuclei
+T|Cerebellar peduncles?|Superior to midbrain, middle to pons, inferior to medulla
+F|Cerebellum functions?|Coordinates and fine-tunes movement, stores learned motor patterns, posture and equilibrium, error correction
+T|CCAS?|Cerebellar cognitive affective syndrome: language, cognition, and mood deficits after cerebellar damage
+T|Subconscious vs voluntary motor control?|Subconscious patterns: cerebellum, cerebral nuclei, midbrain. Complex voluntary movement: cerebral cortex
+F|Limbic system?|The emotional brain; cerebral and diencephalic structures that process and experience emotions
+F|Reticular formation?|Loose gray matter in the brainstem; motor: muscle tone and autonomic functions. Sensory: the RAS
+F|Reticular activating system (RAS)?|Sends signals to the cortex to bring alertness, needed for consciousness
+T|Non-REM vs REM sleep?|Non-REM (~75%): rest, growth, slow waves. REM (~25%): active brain, dreams, memory consolidation
+T|Sleep needs by age?|Infants 17–18 h, teens 8.5–9.5 h, adults 7–8 h
+T|Insomnia vs sleep apnea?|Insomnia: trouble falling or staying asleep. Apnea: breathing interruptions; treated with CPAP
+T|Cognition?|Mental processes of awareness, knowledge, memory, perception, and thinking
+T|Agnosia?|Inability to recognize or understand the meaning of stimuli
+T|Types of memory?|Sensory (seconds), short-term (about 7 items), long-term (can last indefinitely)
+F|Memory encoding?|Needs the amygdala and hippocampus; long-term memory is stored in association cortex; motor memories in premotor cortex and cerebellum
+F|Emotion regions?|Limbic system interprets; prefrontal cortex controls expression; amygdala and hippocampus are key
+F|Language areas?|Wernicke interprets, Broca initiates the speech program, primary motor cortex produces speech
+T|Categorical vs representational hemisphere?|Categorical (with Wernicke area): literal meaning. Representational: emotional content
+T|Aprosodia, apraxia of speech, aphasia?|Aprosodia: dull, emotionless speech. Apraxia: knows what to say but can’t speak properly. Aphasia: trouble understanding or producing speech
+T|How many cranial nerves?|12 pairs, numbered with Roman numerals from most anterior
+F|CN I Olfactory?|Sensory; smell
+F|CN II Optic?|Sensory; vision
+F|CN III Oculomotor?|Motor; moves the eye, lifts the eyelid, changes pupil size and lens shape
+F|CN IV Trochlear?|Motor; superior oblique eye muscle
+F|CN V Trigeminal?|Mixed; face sensation and chewing muscles
+F|CN VI Abducens?|Motor; lateral rectus (abducts the eye)
+F|CN VII Facial?|Mixed; facial expression and taste from the tongue
+F|CN VIII Vestibulocochlear?|Sensory; hearing and equilibrium
+F|CN IX Glossopharyngeal?|Mixed; taste and touch from the tongue, a pharynx muscle
+F|CN X Vagus?|Mixed; pharynx and larynx muscles, visceral sensation, major parasympathetic output
+F|CN XI Accessory?|Motor; neck and pharynx muscles
+F|CN XII Hypoglossal?|Motor; tongue muscles
+T|Sensory-only cranial nerves?|I (olfactory), II (optic), VIII (vestibulocochlear)`,
 "Basics":`T|Levels of organization, smallest to largest?|Chemical, cellular, tissue, organ, organ system, organism
 T|Anatomical position?|Standing upright, facing forward, arms at sides, palms forward
 T|Homeostasis?|Keeping a stable internal environment, mostly through negative feedback
